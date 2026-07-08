@@ -1,0 +1,14 @@
+{
+  "name": "lessons-learned",
+  "private": true,
+  "packageManager": "pnpm@11.5.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev .",
+    "build": "vitepress build .",
+    "preview": "vitepress preview ."
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
+}
